@@ -1,0 +1,5 @@
+{
+  "name": "Real Estate VA Training Generator",
+  "description": "An AI-powered tool to generate practical training content for real estate virtual assistants on any topic. Features multiple generation modes, including fast, deep-dive with thinking, and up-to-date with Google Search. Also includes a tool to edit images using text prompts.",
+  "requestFramePermissions": []
+}
